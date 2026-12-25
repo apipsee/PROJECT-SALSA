@@ -1,0 +1,26 @@
+# Gradle files
+.gradle/
+build/
+dist/
+
+# Local configuration file
+local.properties
+
+# IDE
+.idea/
+.idea_modules/
+*.iml
+*.swp
+*.swo
+*~
+
+# Gradle wrapper
+gradle-wrapper.jar
+
+# macOS
+.DS_Store
+
+# Project specific
+captures/
+.externalNativeBuild
+.cxx/
